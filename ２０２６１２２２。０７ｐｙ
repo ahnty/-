@@ -1,0 +1,9 @@
+a = input("밑변길이를 입력하세요: ")
+b = input("높이를 입력하세요: ")
+c = input("윗변의 길이를 입력하세요: ")
+a = int(a)
+b = int(b)
+c = int(c)
+trapezoidarea = ((a+c)*b)/2
+trapezoidarea = int(trapezoidarea)
+print("trapezoidarea의 밑변길이는",a,"이고  높이는 ",b, "윗변길이는", c, "이고 넓이는" ,trapezoidarea)
