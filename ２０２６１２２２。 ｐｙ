@@ -1,0 +1,10 @@
+people = input("참석자의 수를 입력하시오: ")
+people = int (people)
+ 
+ch = people * 1
+beer = people * 2
+cake = people * 4
+ 
+print("치킨의 수:", ch )
+print("맥수의의 수:", beer )
+print("케익의 수:", cake )
