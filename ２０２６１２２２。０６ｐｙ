@@ -1,0 +1,7 @@
+a = input("가로길이를 입력하세요: ")
+b = input("높이를 입력하세요: ")
+a = int(a)
+b = int(b)
+parallelogramarea = (a * b)
+parallelogramarea = int(parallelogramarea)
+print("parallelogramarea의 가로길이는",a,"이고  높이는 ",b, "이고 넓이는" ,parallelogramarea)
