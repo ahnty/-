@@ -1,0 +1,7 @@
+a = input("가로길이를 입력하세요: ")
+b = input("높이를 입력하세요: ")
+a = int(a)
+b = int(b)
+trianglearea = (a * b)/2
+trianglearea = int(trianglearea)
+print(trianglearea)
