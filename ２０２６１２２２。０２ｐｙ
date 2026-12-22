@@ -1,0 +1,7 @@
+weight = input("체중을 입력하세요: ")
+tall = input("키를 입력하세요: ")
+tall = int(tall)
+tallm = tall/100
+weight = int(weight)
+BMI = weight/(tallm * tallm)
+print("BMI:", BMI)
