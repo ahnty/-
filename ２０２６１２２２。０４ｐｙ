@@ -1,0 +1,7 @@
+a = input("가로길이를 입력하세요: ")
+b = input("세로길이를 입력하세요: ")
+a = int(a)
+b = int(b)
+rectanglearea = (a * b)
+rectanglearea = int(rectanglearea)
+print(rectanglearea)
