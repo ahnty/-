@@ -1,0 +1,8 @@
+a = input("큰원의길이를 입력하세요: ")
+a = int(a)
+b = input("작은원의 길이를 입력하세요: ")
+b = int(b)
+pi = 3.14
+circularringarea = pi*(a**2-b**2)
+print("큰원의 길이는", a, "작은원의 길이는: ",b, "circularring의 넓이는", circularringarea,)
+
