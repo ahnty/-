@@ -1,0 +1,4 @@
+a = input("길이를 입력하세요: ")
+a = int(a)
+cubearea = 6*a**2
+print("한변의 길이는", a, "cube의 넓이는", cubearea,)6
