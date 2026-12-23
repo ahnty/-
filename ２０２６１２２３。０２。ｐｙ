@@ -7,4 +7,4 @@ int (number[0]) * 2**2
 +int (number[4]) * 0.5
 +int (number[5]) * 0.25
 )
-print(tennumber)
+print("변환된 10진수", tennumber)
