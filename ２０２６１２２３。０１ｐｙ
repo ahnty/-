@@ -1,0 +1,8 @@
+number = input("2진수 입력: ")
+
+tennumber= (
+int (number[0]) * 2**2
++int (number[1]) * 2**1
++int (number[2]) * 2**0
+)
+print(tennumber)
